@@ -2,4 +2,3 @@ User-agent: *
 Allow: /
 
 Sitemap: https://alzzatools.com/sitemap.xml
-Sitemap: https://alzzatools.com/daily-pick-tools/sitemap.xml
